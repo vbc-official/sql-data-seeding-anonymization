@@ -1,0 +1,17 @@
+{
+  "name": "sql-data-seeding-anonymization",
+  "displayName": "Deterministic Database Seeding and Production PII Anonymization (Tạo Dữ liệu Mẫu Tất định và Ẩn danh Hóa PII từ Production)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-data-seeding-anonymization",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Deterministic Database Seeding and Production PII Anonymization | Tạo Dữ liệu Mẫu Tất định và Ẩn danh Hóa PII từ Production - Xây dựng dữ liệu seed phát triển idempotent tất định",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-data-seeding-anonymization (Tạo Dữ liệu Mẫu Tất định và Ẩn danh Hóa PII từ Production) to my current task",
+    "Validate inputs and checklist for sql-data-seeding-anonymization"
+  ]
+}
